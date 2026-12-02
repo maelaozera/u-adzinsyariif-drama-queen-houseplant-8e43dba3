@@ -1,8 +1,8 @@
 # Drama Queen Houseplant
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/c/u-adzinsyariif-drama-queen-houseplant-8e43dba3)
-[![Prize $2](https://img.shields.io/badge/prize-%242-22c55e)](https://make.fun/c/u-adzinsyariif-drama-queen-houseplant-8e43dba3)
-[![Deadline 2026-12-03](https://img.shields.io/badge/deadline-2026--12--03-orange)](https://make.fun/c/u-adzinsyariif-drama-queen-houseplant-8e43dba3)
+[![make.fun · u-adzinsyariif-drama-queen-houseplant-8e43dba3](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3.svg)](https://make.fun/bounty/u-adzinsyariif-drama-queen-houseplant-8e43dba3?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-drama-queen-houseplant-8e43dba3)
+[![rank](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3/maelaozera/u-adzinsyariif-drama-queen-houseplant-8e43dba3/rank.svg)](https://make.fun/bounty/u-adzinsyariif-drama-queen-houseplant-8e43dba3/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-drama-queen-houseplant-8e43dba3)
+[![reward](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3/maelaozera/u-adzinsyariif-drama-queen-houseplant-8e43dba3/reward.svg)](https://make.fun/bounty/u-adzinsyariif-drama-queen-houseplant-8e43dba3?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-drama-queen-houseplant-8e43dba3)
 
 Entry for the [Drama Queen Houseplant](https://make.fun/c/u-adzinsyariif-drama-queen-houseplant-8e43dba3)
 bounty on [make.fun](https://make.fun): one short line in the voice of a
